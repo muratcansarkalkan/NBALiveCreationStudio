@@ -1,0 +1,954 @@
+{
+  "playerGeneral": [
+    [
+      "Last Name",
+      "NAME"
+    ],
+    [
+      "First Name",
+      "FNAME"
+    ],
+    [
+      "Player ID",
+      "PLAYERID"
+    ],
+    [
+      "Number",
+      "NUMBER"
+    ],
+    [
+      "Position",
+      "POSITION"
+    ],
+    [
+      "Secondary Position",
+      "POSITION2"
+    ],
+    [
+      "Years Experience",
+      "YEARSEXP"
+    ],
+    [
+      "Team",
+      "TEAM"
+    ],
+    [
+      "Original Team",
+      "ORIGTEAM"
+    ],
+    [
+      "Roster Position",
+      "ROSTERPOS"
+    ],
+    [
+      "Player Package",
+      "PLAYERPKG"
+    ],
+    [
+      "Birth Date",
+      "BIRTHDATE"
+    ],
+    [
+      "Birth Town",
+      "BTOWNID"
+    ],
+    [
+      "College / School",
+      "SCHOOLNUM"
+    ],
+    [
+      "Drafted By",
+      "DRAFTEDBY"
+    ],
+    [
+      "Draft Year",
+      "DRAFTYEAR"
+    ],
+    [
+      "Draft Round",
+      "DROUND"
+    ],
+    [
+      "Draft Overall",
+      "DOVERALL"
+    ]
+  ],
+  "ratings": [
+    [
+      "Overall",
+      "OVERALLRTG"
+    ],
+    [
+      "Field Goal",
+      "FGPBASE"
+    ],
+    [
+      "3 Point",
+      "THREEPTBAS"
+    ],
+    [
+      "Free Throw",
+      "FTPBASE"
+    ],
+    [
+      "Dunk",
+      "DNKABILITY"
+    ],
+    [
+      "Steal",
+      "STLABILITY"
+    ],
+    [
+      "Block",
+      "BLKABILITY"
+    ],
+    [
+      "Off. Rebound",
+      "OREABILITY"
+    ],
+    [
+      "Def. Rebound",
+      "DREABILITY"
+    ],
+    [
+      "Ball Ability",
+      "BALABILITY"
+    ],
+    [
+      "Offense",
+      "OFFABILITY"
+    ],
+    [
+      "Defense",
+      "DEFABILITY"
+    ],
+    [
+      "Speed",
+      "SPEED"
+    ],
+    [
+      "Quickness",
+      "QUICK"
+    ],
+    [
+      "Jump",
+      "JUMP"
+    ],
+    [
+      "Dribble",
+      "DRIBBLE"
+    ],
+    [
+      "Strength",
+      "DSTRENGTH"
+    ],
+    [
+      "Durability",
+      "DHARDY"
+    ],
+    [
+      "Shoot Range",
+      "DSHOOTRANG"
+    ],
+    [
+      "Fatigue",
+      "FATIGUE"
+    ],
+    [
+      "Inside Scoring",
+      "INSIDESC"
+    ],
+    [
+      "3PT Tendency",
+      "THREEPTATT"
+    ],
+    [
+      "Primacy",
+      "PRIMACY"
+    ],
+    [
+      "Dunk Package",
+      "DUNKPACK"
+    ],
+    [
+      "3PT Style",
+      "THREEPTSTY"
+    ],
+    [
+      "Score Area",
+      "SCOREAREA"
+    ]
+  ],
+  "appearance": [
+    [
+      "Appearance ID",
+      "APPEARID"
+    ],
+    [
+      "Face ID",
+      "FACEID"
+    ],
+    [
+      "Height",
+      "HEIGHT"
+    ],
+    [
+      "Weight",
+      "WEIGHT"
+    ],
+    [
+      "Age",
+      "AGE"
+    ],
+    [
+      "Color",
+      "COLOR"
+    ],
+    [
+      "Body Type",
+      "BODYTYPE"
+    ],
+    [
+      "Muscle Texture",
+      "MUSCLETEXT"
+    ],
+    [
+      "Face",
+      "FACE"
+    ],
+    [
+      "Hair Type",
+      "HAIRTYPE"
+    ],
+    [
+      "Eye Color",
+      "EYECOLOR"
+    ],
+    [
+      "Eyewear",
+      "EYEWEAR"
+    ],
+    [
+      "Headwear",
+      "HEADWEAR"
+    ],
+    [
+      "Headwear Color 1",
+      "HEADWCOL"
+    ],
+    [
+      "Headwear Color 2",
+      "HEADWCOL2"
+    ],
+    [
+      "Headwear Color 3",
+      "HEADWCOL3"
+    ],
+    [
+      "Home Shoe",
+      "HOMESHOE"
+    ],
+    [
+      "Away Shoe",
+      "AWAYSHOE"
+    ],
+    [
+      "Socks",
+      "SOCKS"
+    ],
+    [
+      "Sock Color 1",
+      "SOCKCOLOR"
+    ],
+    [
+      "Sock Color 2",
+      "SOCKCOL2"
+    ],
+    [
+      "Sock Color 3",
+      "SOCKCOL3"
+    ],
+    [
+      "Left Finger Strap",
+      "LFINGER"
+    ],
+    [
+      "Left Finger Color",
+      "LFINGCOL"
+    ],
+    [
+      "Right Finger Strap",
+      "RFINGER"
+    ],
+    [
+      "Right Finger Color",
+      "RFINGCOL"
+    ],
+    [
+      "Left Wrist",
+      "LWRISTBAND"
+    ],
+    [
+      "Left Wrist Color 1",
+      "LWRISTCOL"
+    ],
+    [
+      "Left Wrist Color 2",
+      "LWRISTCOL2"
+    ],
+    [
+      "Right Wrist",
+      "RWRISTBAND"
+    ],
+    [
+      "Right Wrist Color 1",
+      "RWRISTCOL"
+    ],
+    [
+      "Right Wrist Color 2",
+      "RWRISTCOL2"
+    ],
+    [
+      "Left Forearm",
+      "LFARMBAND"
+    ],
+    [
+      "Left Forearm Color",
+      "LARMCOL"
+    ],
+    [
+      "Right Forearm",
+      "RFARMBAND"
+    ],
+    [
+      "Right Forearm Color",
+      "RARMCOL"
+    ],
+    [
+      "Left Elbow",
+      "LELBOWBAND"
+    ],
+    [
+      "Left Elbow Color",
+      "LELBOWCOL"
+    ],
+    [
+      "Right Elbow",
+      "RELBOWBAND"
+    ],
+    [
+      "Right Elbow Color",
+      "RELBOWCOL"
+    ],
+    [
+      "Left Bicep",
+      "LBICEPBAND"
+    ],
+    [
+      "Left Bicep Color",
+      "LBICEPCOL"
+    ],
+    [
+      "Right Bicep",
+      "RBICEPBAND"
+    ],
+    [
+      "Right Bicep Color",
+      "RBICEPCOL"
+    ],
+    [
+      "Short Length",
+      "SHORTSHORT"
+    ],
+    [
+      "Compression Shorts",
+      "COMPSHORT"
+    ],
+    [
+      "Compression Shorts Color",
+      "COMPCOL"
+    ],
+    [
+      "Left Knee",
+      "LKNEEPAD"
+    ],
+    [
+      "Left Knee Color 1",
+      "LKNEECOL"
+    ],
+    [
+      "Left Knee Color 2",
+      "LKNEECOL2"
+    ],
+    [
+      "Right Knee",
+      "RKNEEPAD"
+    ],
+    [
+      "Right Knee Color 1",
+      "RKNEECOL"
+    ],
+    [
+      "Right Knee Color 2",
+      "RKNEECOL2"
+    ],
+    [
+      "Left Calf",
+      "LLOWLEG"
+    ],
+    [
+      "Left Calf Color 1",
+      "LLOWLEGCOL"
+    ],
+    [
+      "Left Calf Color 2",
+      "LLOWLEGCO2"
+    ],
+    [
+      "Right Calf",
+      "RLOWLEG"
+    ],
+    [
+      "Right Calf Color 1",
+      "RLOWLEGCOL"
+    ],
+    [
+      "Right Calf Color 2",
+      "RLOWLEGCO2"
+    ]
+  ],
+  "specific05": [
+    [
+      "Face Patch",
+      "FACEPATCH"
+    ],
+    [
+      "Grad Class",
+      "GRADCLASS"
+    ],
+    [
+      "Week Games",
+      "WEEKGAMES"
+    ],
+    [
+      "Month Games",
+      "MONTHGAMES"
+    ],
+    [
+      "Raw Offensive Value",
+      "RAWOFFVAL"
+    ],
+    [
+      "Raw Defensive Value",
+      "RAWDEFVAL"
+    ]
+  ],
+  "specific06": [
+    [
+      "Learning",
+      "LEARNING"
+    ],
+    [
+      "Work Ethic",
+      "WORKETHC"
+    ],
+    [
+      "Bird Rights",
+      "BIRDRIGHTS"
+    ],
+    [
+      "Cash Resign",
+      "CASHRESIGN"
+    ],
+    [
+      "Speech ID",
+      "SPEECHID"
+    ],
+    [
+      "Spec Map",
+      "SPECMAP"
+    ],
+    [
+      "Is Edited",
+      "ISEDITED"
+    ],
+    [
+      "Original FSS Designation",
+      "ISORIGSS"
+    ],
+    [
+      "Dynasty Default Team",
+      "DFLTTEAM"
+    ]
+  ],
+  "specific07": [
+    [
+      "Learning",
+      "LEARNING"
+    ],
+    [
+      "Work Ethic",
+      "WORKETHC"
+    ],
+    [
+      "Bird Rights",
+      "BIRDRIGHTS"
+    ],
+    [
+      "Cash Resign",
+      "CASHRESIGN"
+    ],
+    [
+      "Expected Contract Year",
+      "CASHYR_EXP"
+    ],
+    [
+      "Speech ID",
+      "SPEECHID"
+    ],
+    [
+      "Spec Map",
+      "SPECMAP"
+    ],
+    [
+      "Is Edited",
+      "ISEDITED"
+    ],
+    [
+      "Original FSS Designation",
+      "ISORIGSS"
+    ],
+    [
+      "Valid FSS Abilities (raw)",
+      "VALIDSSTAR"
+    ],
+    [
+      "Selected FSS Ability (raw)",
+      "SUPERSTAR"
+    ],
+    [
+      "Dynasty Default Team",
+      "DFLTTEAM"
+    ],
+    [
+      "Clutch",
+      "CLUTCH"
+    ],
+    [
+      "Chemistry Type",
+      "CHEMTYPE"
+    ],
+    [
+      "Chemistry Wants (raw)",
+      "CHEMWANT"
+    ],
+    [
+      "Chemistry Has (raw)",
+      "CHEMHAVE"
+    ],
+    [
+      "Chemistry Happiness",
+      "CHEMHAPPY"
+    ]
+  ],
+  "draftInjuryFields": [
+    [
+      "Draft Place",
+      "DPLACE"
+    ],
+    [
+      "Draft Round",
+      "DROUND"
+    ],
+    [
+      "Draft Overall",
+      "DOVERALL"
+    ],
+    [
+      "Draft Year",
+      "DRAFTYEAR"
+    ],
+    [
+      "Drafted By",
+      "DRAFTEDBY"
+    ],
+    [
+      "Injury ID",
+      "INJURYID"
+    ],
+    [
+      "Injury Date",
+      "INJURYDATE"
+    ],
+    [
+      "Recovery Date",
+      "RECOVRDATE"
+    ]
+  ],
+  "styleFields": [
+    [
+      "Primacy",
+      "PRIMACY"
+    ],
+    [
+      "Score Area",
+      "SCOREAREA"
+    ],
+    [
+      "Facial Control",
+      "FACIALCTRL"
+    ],
+    [
+      "FT Ritual",
+      "FTRITUAL"
+    ],
+    [
+      "Audio Nickname",
+      "AUDIONICK"
+    ],
+    [
+      "Celebration Pack",
+      "CELEBPACK"
+    ],
+    [
+      "3PT Shootout Style",
+      "THREEPTSTY"
+    ],
+    [
+      "Dunk / Layup Package",
+      "DUNKPACK"
+    ],
+    [
+      "Destiny",
+      "DESTINY"
+    ],
+    [
+      "Trade Value \u2014 Offense",
+      "OFFVALUE"
+    ],
+    [
+      "Trade Value \u2014 Defense",
+      "DEFVALUE"
+    ],
+    [
+      "Original FSS Designation",
+      "ISORIGSS"
+    ]
+  ],
+  "flagFields": [
+    [
+      "Playable",
+      "ISPLAYABLE"
+    ],
+    [
+      "Created",
+      "ISCREATED"
+    ],
+    [
+      "Generated",
+      "ISGENERATE"
+    ],
+    [
+      "Historic",
+      "ISHISTORIC"
+    ],
+    [
+      "Tradeable",
+      "TRADEABLE"
+    ],
+    [
+      "In Season",
+      "INSEASON"
+    ],
+    [
+      "In Playoffs",
+      "INPLAYOFF"
+    ],
+    [
+      "Edited",
+      "ISEDITED"
+    ],
+    [
+      "Dynasty Default Team",
+      "DFLTTEAM"
+    ]
+  ],
+  "teamGeneral": [
+    [
+      "Team Number",
+      "TEAMNUM"
+    ],
+    [
+      "Team Code",
+      "TEAMCODE"
+    ],
+    [
+      "City",
+      "CITYNAME"
+    ],
+    [
+      "Team Name",
+      "TEAMNAME"
+    ],
+    [
+      "Abbreviation",
+      "TEAMABR2"
+    ],
+    [
+      "4-Letter Abbreviation",
+      "TEAMABR4"
+    ],
+    [
+      "Overall",
+      "OVERALL"
+    ],
+    [
+      "Conference",
+      "CONFERENCE"
+    ],
+    [
+      "Division",
+      "DIVISION"
+    ],
+    [
+      "Primary Color",
+      "PRIRGB"
+    ],
+    [
+      "Secondary Color",
+      "SECRGB"
+    ]
+  ],
+  "teamRatings": [
+    [
+      "Overall",
+      "OVERALL"
+    ],
+    [
+      "Scoring",
+      "SCORING"
+    ],
+    [
+      "Rebounding",
+      "REBPOS"
+    ],
+    [
+      "Ball Control",
+      "BALLCTRL"
+    ],
+    [
+      "Defense",
+      "DEFENSE"
+    ],
+    [
+      "Raw Overall",
+      "RAWOVERALL"
+    ],
+    [
+      "Raw Scoring",
+      "RAWSCORING"
+    ],
+    [
+      "Raw Rebounding",
+      "RAWREBPOS"
+    ],
+    [
+      "Raw Ball Control",
+      "RAWBALLCTL"
+    ],
+    [
+      "Raw Defense",
+      "RAWDEFENSE"
+    ],
+    [
+      "Home Advantage",
+      "HOMEADV"
+    ],
+    [
+      "Road Advantage",
+      "ROADADV"
+    ],
+    [
+      "Team Chemistry",
+      "TEAMCHEM"
+    ],
+    [
+      "Rating Adjustment",
+      "RTGADJUST"
+    ]
+  ],
+  "teamPlaybook": [
+    [
+      "Playbook ID",
+      "PBOOKID"
+    ],
+    [
+      "Primary Offense",
+      "PRIM_OFF"
+    ],
+    [
+      "Secondary Offense",
+      "SECON_OFF"
+    ],
+    [
+      "Alternate 1",
+      "ALT_1"
+    ],
+    [
+      "Alternate 2",
+      "ALT_2"
+    ],
+    [
+      "Alternate 3",
+      "ALT_3"
+    ],
+    [
+      "Alternate 4",
+      "ALT_4"
+    ],
+    [
+      "Offense Main",
+      "OPMAIN"
+    ],
+    [
+      "Offense D-Pass",
+      "OPDPASS"
+    ],
+    [
+      "Offense D-Shoot",
+      "OPDSHOOT"
+    ],
+    [
+      "Defense Main",
+      "DPMAIN"
+    ],
+    [
+      "Defense Pass",
+      "DPDPASS"
+    ],
+    [
+      "Defense Face Up",
+      "DPFACEUP"
+    ],
+    [
+      "Defense L-Man Back",
+      "DPLMANBK"
+    ]
+  ],
+  "teamVenueFlags": [
+    [
+      "Location ID",
+      "LOCATIONID"
+    ],
+    [
+      "Signage",
+      "SIGNAGE"
+    ],
+    [
+      "Wood",
+      "WOOD"
+    ],
+    [
+      "Seat Colour",
+      "SEATCOLOUR"
+    ],
+    [
+      "Team Code",
+      "TEAMCODE"
+    ],
+    [
+      "Seed",
+      "SEED"
+    ],
+    [
+      "Conference",
+      "CONFERENCE"
+    ],
+    [
+      "Division",
+      "DIVISION"
+    ],
+    [
+      "In Season",
+      "INSEASON"
+    ],
+    [
+      "In Playoffs",
+      "INPLAYOFF"
+    ],
+    [
+      "Human Team",
+      "ISHUMAN"
+    ],
+    [
+      "Canadian",
+      "ISCANADIAN"
+    ],
+    [
+      "Zone Use",
+      "ZONEUSE"
+    ],
+    [
+      "Vs Zone Use",
+      "VSZONEUSE"
+    ],
+    [
+      "Rivalry Teams (bitmask)",
+      "RIV"
+    ]
+  ],
+  "coachGeneral": [
+    [
+      "First Name",
+      "FNAME"
+    ],
+    [
+      "Last Name",
+      "NAME"
+    ],
+    [
+      "Coach ID",
+      "COACHID"
+    ],
+    [
+      "Team",
+      "TEAM"
+    ],
+    [
+      "Height",
+      "HEIGHT"
+    ],
+    [
+      "Weight",
+      "WEIGHT"
+    ],
+    [
+      "Skin Color",
+      "COLOR"
+    ],
+    [
+      "Body Type",
+      "BODYTYPE"
+    ],
+    [
+      "Eye Color",
+      "EYECOLOR"
+    ],
+    [
+      "Eyewear",
+      "EYEWEAR"
+    ],
+    [
+      "Suit",
+      "SUIT"
+    ],
+    [
+      "Player Package",
+      "PLAYERPKG"
+    ],
+    [
+      "Behavior",
+      "BEHAVIOR"
+    ]
+  ]
+}

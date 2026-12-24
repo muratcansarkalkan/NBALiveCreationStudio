@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nba-live-creation-studio"
+version = "0.1.15a1"
+description = "Open-source PyQt6 roster editor for NBA Live 2005, 06, 07 and 08"
+requires-python = ">=3.10"
+license = "GPL-3.0-only"
+dependencies = ["PyQt6>=6.4,<7", "numpy>=1.24,<3", "Pillow>=12,<14", "pandas>=2,<4"]
+
+[project.scripts]
+nba-live-studio = "nba_live_studio.ui:main"
+
+[tool.setuptools.package-data]
+PhotoshopTemplates = ["NBA_Live_07/NBA_Live_07_*.psd", "NBA_Live_08/NBA_Live_08_*.psd"]
+"nba_live_studio.converter" = ["*.csv", "*.md", "2005save/*.dbf", "2006save/*.dbf"]
+nba_live_studio = ["*.json", "*.csv", "data/*.png", "data/logo_bases/*/*.big", "data/logo_bases/*/*.fsh"]
+
+[tool.setuptools.packages.find]
+include = ["nba_live_studio*", "PhotoshopTemplates"]
+namespaces = false

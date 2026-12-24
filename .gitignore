@@ -1,0 +1,85 @@
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+*.egg-info/
+.eggs/
+build/
+dist/
+*.whl
+pip-wheel-metadata/
+
+# Test, coverage and analysis output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+/cpp_reference
+/cpp_reference.exe
+/tests/native_reference/bridge.exe
+*.obj
+*.o
+*.pdb
+
+# Editor, OS and Photoshop scratch files
+.idea/
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
+*.swp
+*~
+*.log
+*.tmp
+*.bak
+*.psd~
+Photoshop Temp*
+
+# Local saves, source rosters and extracted game data
+/saves/
+/rosters/
+/game/
+/games/
+/exports/
+/local/
+/scratch/
+*.[Rr][Oo][Ss]
+*.[Dd][Bb][Ff]
+*.[Vv][Ii][Vv]
+*.[Bb][Ii][Gg]
+*.[Ff][Ss][Hh]
+*.[Ee][Bb][Oo]
+*.[Bb][Ii][Nn]
+[Ss][Aa][Vv][Ee].[Dd][Aa][Tt]
+
+# Required converter schemas and logo bases ship with the application.
+!/nba_live_studio/converter/2005save/*.dbf
+!/nba_live_studio/converter/2006save/*.dbf
+!/nba_live_studio/data/logo_bases/*/*.big
+!/nba_live_studio/data/logo_bases/*/*.fsh
+
+# Studio backups, staging areas and generated exports
+StudioBackup-*/
+StudioAssetBackups/
+.studio-save-*/
+.studio-asset-*
+Live200[56]_[0-9][0-9][0-9][0-9]_????????/
+conversion_players.csv
+conversion_warnings.csv
+conversion_summary.txt
+NBA_Live_??_Logo_Templates/
+
+# Local handoff bundles. Keep Markdown, lookup data and source PSDs.
+/handouts/**/*.zip

@@ -1,0 +1,149 @@
+{
+  "version": "0.1.11-alpha",
+  "python": "3.12.14",
+  "dependencies": {
+    "PyQt6": "6.12.0",
+    "PyQt6-Qt6": "6.12.0",
+    "PyQt6-sip": "13.13.0",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0"
+  },
+  "automated_tests_passed": 174,
+  "asset_fixtures": "synthetic APT/CONST/UI EBO/FSH/BIG/VIV",
+  "ui_visual_check": "bulk operation review and before/after table; prior editor layouts",
+  "prior_cpp_parity": {
+    "last_run": "0.1.0-alpha",
+    "dbf_byte_comparisons_matched": 100,
+    "calculation_cases_matched": 2000
+  },
+  "not_tested": [
+    "specific Live 06 generic shoe mismatch; available DBFs are 2005 samples",
+    "native Windows drag interaction",
+    "in-game edited roster behavior",
+    "new logo packages in native games",
+    "Photoshop application open/export"
+  ],
+  "sock_preview_regression": "IDs 1/2 resolve so01/so02; r001/r002 DBF texture values retained",
+  "real_asset_check": {
+    "file": "atlac93h.viv",
+    "fsh_entries_decoded": 5,
+    "buni_dimensions": [
+      512,
+      512
+    ],
+    "buni_visual_check": "passed"
+  },
+  "native_roster_navigation_regression": {
+    "previous_version": "0.1.3-alpha: native crash reproduced",
+    "fixed_version": "0.1.10-alpha: switching, duplicate/import rebuilds, bulk notification and drop handler",
+    "iterations": 12,
+    "asynchronous_portraits": true
+  },
+  "asset_directory_checks": [
+    "faces loose/case-insensitive",
+    "nba and faces named archives",
+    "uniform archive in faces/uniforms",
+    "sgsm then nba then faces priority",
+    "active faces override install/backup"
+  ],
+  "player_operation_checks": [
+    "duplicate ratings/appearance/contract/stats",
+    "optional career history and ID remapping",
+    "reserved IDs including physical tombstones",
+    "full-team and overflow rejection",
+    "append/removal atomic rollback",
+    "stale review rejection",
+    "legacy C++ JSON and empty destination",
+    "opaque fields and raw byte retention",
+    "editable JSON values override raw record",
+    "UI review/cancel/export/import/remove",
+    "save/reload soft removal"
+  ],
+  "field_control_checks": [
+    "birthtown/state search and ID selection",
+    "height labels and typed feet/inches",
+    "new player height control",
+    "calendar popup and YYYYMMDD/zero preservation",
+    "RGB boundaries, hex validation, dialog cancel",
+    "indexed skin tone and observed body/eye IDs",
+    "accessory enums and conditional custom colors",
+    "teamgear form and proxy/table picker",
+    "focused color save",
+    "Documents save-folder defaults for 05/06"
+  ],
+  "teams_jerseys_checks": [
+    "Teams General/Ratings/Playbook/Venue-Flags/GUI/All Fields",
+    "General default and lazy GUI",
+    "selected tab retained across teams",
+    "General changes refreshed in All Fields",
+    "team and text filters combine; empty selection cleared",
+    "known neck/name mappings and unknown preservation",
+    "source-row editing after jersey filter"
+  ],
+  "coach_team_checks": [
+    "user TEAMCODE 0-14, CONFERENCE 0-4, DIVISION 0-7",
+    "user coach COLOR/BODYTYPE/EYECOLOR/EYEWEAR",
+    "SUIT/BEHAVIOR remain numeric",
+    "Free Agents classification 3",
+    "coach team-ID selection and field aliases"
+  ],
+  "user_verified": [
+    "Windows runtime and redirected Documents folder behavior",
+    "Real frontend jersey BIG number rendering across actual packages"
+  ],
+  "lookup_validation_checks": [
+    "user enum mappings including TEAMCODE 13/14",
+    "hash collisions and stripped keys",
+    "UTF8/Latin1 and corrupt offsets",
+    "locale/gameloc priority",
+    "generic shoes, retro/black socks and headband families",
+    "reload names and read-only lookup column",
+    "career/coach/teamgear foreign keys",
+    "town/state/school/injury/location foreign keys",
+    "free agents TEAMCODE 3",
+    "validator byte preservation"
+  ],
+  "pending_mappings": [
+    "coach SUIT",
+    "coach BEHAVIOR"
+  ],
+  "other_tools": {
+    "Headshape Wizard": "disabled; embed existing Python tool later",
+    "Jersey Editor": "disabled; embed existing Python tool later",
+    "Audio Studio": "disabled; embed existing Python tool later"
+  },
+  "bulk_record_roster_checks": [
+    "bulk scope/clamp/recalculation and FSS rules",
+    "prepare/cancel changes no original bytes",
+    "stale plans and multi-table rollback",
+    "independent and template coach records",
+    "jersey structural template and fresh IDs/save-reload",
+    "restore appearance and optional linked history",
+    "MIME player IDs and foreign-token rejection",
+    "occupied-slot swaps/full-team rejection",
+    "native-source refresh deferred",
+    "File/Edit/Tools menus and shared shortcuts",
+    "Save failure blocks close/open",
+    "generic sentinel/tombstone ordinal stability"
+  ],
+  "real_localization_check": {
+    "games": [
+      "2005",
+      "08"
+    ],
+    "files_per_game": [
+      "locale.eng",
+      "gameloc.eng"
+    ],
+    "generic_locale_labels_verified": "1\u201318",
+    "shoe_dbfs": "two identical 2005 samples; no matching Live 06 set"
+  },
+  "logo_creation": {
+    "template_source": "user-supplied logocreation_base.zip",
+    "game_type_combinations": 16,
+    "psds": "layered RGBA-compatible PSD; programmatic verification",
+    "ui_visual": "offscreen Qt dialog with composed supplied base",
+    "installation": "game/nba, case-insensitive path, timestamped backups, atomic replacement",
+    "game_runtime": "not tested"
+  }
+}

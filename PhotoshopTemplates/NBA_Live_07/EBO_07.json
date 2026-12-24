@@ -1,0 +1,152 @@
+{
+  "at": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_192x62"
+  },
+  "bo": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "ch": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_162x62"
+  },
+  "ci": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "cl": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_162x62"
+  },
+  "da": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "de": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "dt": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "go": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "ho": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x128_EBO_139x102"
+  },
+  "in": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "lc": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "ll": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_162x62"
+  },
+  "me": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "mi": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x128_EBO_162x100"
+  },
+  "ml": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x128_EBO_162x102"
+  },
+  "mn": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "nj": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "no": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "ny": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "or": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "pd": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "ph": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "po": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "sa": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x128_EBO_162x85"
+  },
+  "sn": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "st": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "to": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "ut": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  },
+  "wa": {
+    "large": "NBA_Live_07_large_256x256",
+    "roadtrip": "NBA_Live_07_roadtrip_128x128",
+    "port_lrg": "NBA_Live_07_port_lrg_256x64_EBO_139x62"
+  }
+}
