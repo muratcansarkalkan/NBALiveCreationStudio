@@ -81,5 +81,6 @@ conversion_warnings.csv
 conversion_summary.txt
 NBA_Live_??_Logo_Templates/
 
-# Local handoff bundles. Keep Markdown, lookup data and source PSDs.
-/handouts/**/*.zip
+# Personal artwork and handoff notes. Keep the bundled PhotoshopTemplates tracked.
+/assets/
+/handouts/

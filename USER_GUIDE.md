@@ -301,7 +301,7 @@ The converter exports to **NBA Live 2005 or 06**. For 07/08, the converter comma
 5. Open **Player report** and search for failed inserts, missing speech and generic faces. Use **Edit selected match** to correct a package or speech assignment. Saving a match writes the output directly. In 2005, speech uses PLAYERID, so Studio updates APPEARID too. In 06, SPEECHID is separate. The player report updates after manual matching. The original summary and warning files stay unchanged.
 6. Choose **Open in Studio** to inspect the generated pair. For an in-game test, copy a compatible complete save of the same year into a new slot and replace only `players.dbf` and `appearance.dbf` in that copy. Validate it with the other tables present. Check teams, slots, faces, speech and linked history.
 
-The converter does not create the other save files, artwork or speech audio. See the [conversion notes](handouts/Roster_Conversion_2026-12-24.md) for mapping details.
+The converter does not create the other save files, artwork or speech audio. See [Ratings conversion](nba_live_studio/converter/RATINGS.md) for details on how player ratings are calculated.
 
 ## 12. Validation and troubleshooting
 

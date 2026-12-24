@@ -121,6 +121,6 @@ For a focused logo check, use `python -m unittest discover -s tests -p "test_log
 - [User guide](USER_GUIDE.md) and [logo dimensions and file names](docs/features/LOGO_CREATOR.md)
 - [2005 bodies](docs/features/BODYTYPE_2005.md), [2005 trade valuation](docs/technical/TRADE_2005.md), [contract expectations](docs/features/CONTRACT_EXPECTATIONS.md) and [re-sign calculations](docs/features/CASHRESIGN.md)
 - [Common BIN files](docs/technical/COMMON_BIN.md), [07/08 tuning](docs/technical/TUNING_0708.md) and [08 schema findings](docs/research/NBA_Live_08_Findings.md)
-- [Converter ratings](nba_live_studio/converter/RATINGS.md) and [conversion workflow](handouts/Roster_Conversion_2026-12-24.md)
+- [Converter ratings](nba_live_studio/converter/RATINGS.md) and [conversion workflow](USER_GUIDE.md#11-nba-2k14-conversion)
 
 Application source is licensed under [GPL-3.0-only](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for dependencies and supplied data. Game art and reference assets retain their owners’ rights.
